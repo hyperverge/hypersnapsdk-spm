@@ -1,3 +1,9 @@
+#### 6.12.0 [10 Dec 2026]
+- Enhancements
+  - Added support for iPhone Duo (closed, open and half-open postures)
+- Bug Fixes
+  - Fixed alert text constraint issues
+  - Fixed the doc capture text config missing, and added support for the `docCapture_docNotFound` key
 #### 6.11.0 [27 Nov 2026]
 - Enhancements
   - Added support for `retakeIfFaceNotPresent` on error code 22 (face not present)
