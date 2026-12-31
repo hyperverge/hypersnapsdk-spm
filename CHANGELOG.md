@@ -1,3 +1,7 @@
+#### 6.12.1 [31 Dec 2026]
+- Bug Fixes
+  - Fixed the camera preview rotation on the iPhone Duo inner display
+  - Fixed a crash in jailbreak detection when a loaded library has no name
 #### 6.12.0 [10 Dec 2026]
 - Enhancements
   - Added support for iPhone Duo (closed, open and half-open postures)

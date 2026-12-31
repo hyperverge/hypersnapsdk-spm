@@ -10,8 +10,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "HyperSnapSDK",
-      url: "https://hvsdk.s3.amazonaws.com/ios/release/hypersnapsdk/6.12.0/HyperSnapSDK.xcframework.zip",
-      checksum: "4ef99416f2843e16eca9a793d3494cddabdafe6b74876e6a0f2536f1f386a0fb"
+      url: "https://hvsdk.s3.amazonaws.com/ios/release/hypersnapsdk/6.12.1/HyperSnapSDK.xcframework.zip",
+      checksum: "ffa59decc9de01fcc8c40bfe86bf518f9e4a03c32edd01e8641851bee75fab80"
     ),
     .target(
       name: "HyperSnapSDKResources",
